@@ -5,7 +5,6 @@ export async function onRequest(context) {
   // 1. Redirecionamentos Canônicos no Edge
   if (
     url.hostname.endsWith('.pages.dev') ||
-    url.hostname.endsWith('repsantograu.online') ||
     url.hostname === 'repsantograu.com.br' ||
     url.protocol === 'http:'
   ) {

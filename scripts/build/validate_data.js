@@ -24,7 +24,7 @@ const vagasSchema = z
       .number()
       .int()
       .min(0, 'occupied_slots deve ser um número inteiro >= 0'),
-    room_type: z.string().min(1, 'room_type não pode ser vazio'),
+    room_type: z.string().optional().default(''),
   })
   .refine((data) => data.total_slots >= data.occupied_slots, {
     message:

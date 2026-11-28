@@ -181,12 +181,16 @@ try {
     console.warn('Warning: Could not find #vacancy-badge in index.html');
   }
 
-  // 2. Update FAQ Text
-  const faqRegex = /Atualmente\s+as\s+vagas\s+são\s+para\s+[\s\S]*?\./g;
-  const newFaqText = `Atualmente as vagas são para ${room_type}.`;
+  // 2. Update FAQ Text (suporta room_type opcional e é idempotente)
+  const faqRegex =
+    /(As\s+vagas\s+são\s+abertas\s+semestralmente\.)(?:\s+Atualmente\s+as\s+vagas\s+são\s+para\s+[\s\S]*?\.)?(\s+O\s+valor\s+inclui)/g;
+  const trimmedRoomType = (room_type || '').trim();
+  const newFaqReplacement = trimmedRoomType
+    ? `$1 Atualmente as vagas são para ${trimmedRoomType}.$2`
+    : `$1$2`;
 
   if (faqRegex.test(indexHtml)) {
-    indexHtml = indexHtml.replace(faqRegex, newFaqText);
+    indexHtml = indexHtml.replace(faqRegex, newFaqReplacement);
     console.log('FAQ text updated.');
   } else {
     console.warn('Warning: Could not find FAQ text pattern in index.html');

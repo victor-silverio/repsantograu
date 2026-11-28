@@ -1,8 +1,9 @@
 name: Update Ratings
 
 on:
-  schedule:
-    - cron: '0 1 * * 1'
+  # Desativado temporariamente até renovar as credenciais do SEO bot
+  # schedule:
+  #   - cron: '0 1 * * 1'
   workflow_dispatch:
 
 jobs:

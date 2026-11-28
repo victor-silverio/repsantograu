@@ -28,30 +28,28 @@ A arquitetura foi desenhada para ser segura e extremamente rápida.
 
 ### Infraestrutura
 
-- **Cloudflare:** Atua como proxy reverso, gerenciando DNS, protegendo contra DDoS e servindo assets via CDN global.
-- **Azure Static Web Apps:** Hospedagem serverless com CI/CD integrado ao GitHub. Gerencia automaticamente certificados SSL/TLS.
+- **Cloudflare Pages & CDN:** Hospedagem estática na borda global com CI/CD integrado ao GitHub, SSL/TLS automático, proteção DDoS e Edge Middleware (`functions/_middleware.js`) para redirecionamento canônico 301 e Early Hints (HTTP 103).
 
-### Configurações de Segurança (`staticwebapp.config.json`)
+### Configurações de Segurança (`public/_headers`)
 
-- **Rotas Protegidas:** Acesso negado (`404`) a arquivos de infraestrutura (`/node_modules`, `/src`, `package.json`, scripts Python).
 - **Headers de Segurança:**
   - `Content-Security-Policy`: Restringe fontes de scripts/estilos.
-  - `X-Frame-Options`: Bloqueia clickjacking.
-  - `HSTS`: Força HTTPS por padrão.
-  - `Permissions-Policy`: Desativa recursos sensíveis (câmera, mic).
+  - `X-Frame-Options`: Bloqueia clickjacking (`DENY`).
+  - `HSTS`: Força HTTPS com `includeSubDomains; preload`.
+  - `Permissions-Policy`: Desativa recursos sensíveis (câmera, microfone, geolocalização).
 
 ### Otimizações Web Vitals
 
-- **Imagens:** Formato WebP com decoding assimétrico e lazy loading.
-- **Cache:** Estratégias de cache via Service Worker (Stale-While-Revalidate para assets, NetworkFirst para docs).
-- **Minificação:** HTML e JS comprimidos no build de produção.
-- **Fonts:** Carregamento otimizado de fontes.
+- **Imagens:** Formatos AVIF e WebP com decoding assíncrono e lazy loading.
+- **Cache:** CDN edge-cached com `immutable` para assets estáticos e cache-busting via hash SHA-256 nos HTMLs (sem Service Worker).
+- **Minificação:** HTML, CSS, JS e JSON comprimidos no build de produção.
+- **Fonts:** Fontes locais (WOFF2) com preload e Early Hints.
 
 ---
 
 ## 🤖 Automação e CI/CD
 
-O site se mantém atualizado automaticamente através de workflows do GitHub Actions, eliminando manutenção manual repetitiva.
+O site se mantém atualizado automaticamente através do pipeline de build e de workflows do GitHub Actions, eliminando manutenção manual repetitiva.
 
 ### 1. Atualização de Avaliações (`rating_update.yml`)
 
@@ -59,16 +57,16 @@ O site se mantém atualizado automaticamente através de workflows do GitHub Act
 - **O que faz:** Consulta a Google Places API para atualizar a nota e número de avaliações da república.
 - **Script:** `scripts/automation/rating_update.py`
 
-### 2. Metadados e Sitemap (`lastmod_update.yml`)
+### 2. Metadados e Sitemap (Build Step)
 
-- **Quando:** Diariamente (01:30 UTC).
-- **O que faz:** Atualiza a data de modificação no `sitemap.xml` e `humans.txt` para manter bots de busca informados sobre o frescor do conteúdo.
-- **Script:** `scripts/automation/lastmod_update.py`
+- **Quando:** Durante o processo de build (`npm run build:dist`).
+- **O que faz:** Atualiza as datas `<lastmod>` no `public/sitemap.xml` (via `git log`) e a data em `public/humans.txt`.
+- **Script:** `scripts/automation/update_metadata.js`
 
 ### 3. Vagas e Comodidades (Build Step)
 
 - **Quando:** Durante o processo de build (`npm run build`).
-- **O que faz:** Função Node.js que regenera o HTML principal atualizando as informações de vagas disponíveis, comodidades e metadados SEO (JSON-LD), com base no conteúdo de `src/data/vagas.json` e `src/data/amenities.json`.
+- **O que faz:** Valida com Zod e regenera o HTML principal atualizando as informações de vagas disponíveis, comodidades e metadados SEO (JSON-LD), com base no conteúdo de `src/data/vagas.json` e `src/data/amenities.json`.
 - **Script:** `scripts/build/update_vacancy.js`
 
 ---
@@ -78,26 +76,29 @@ O site se mantém atualizado automaticamente através de workflows do GitHub Act
 ```
 repsantograu/
 ├── .github/workflows/          # Workflows de CI/CD e automação
-├── docs/                       # Documentação interna e materiais extras
+├── docs/                       # Documentação interna (Dev_Guide.md) e divulgação
+├── functions/                  # Edge Middleware do Cloudflare Pages (_middleware.js)
 ├── public/                     # Arquivos estáticos (Copiados direto pro dist)
-│   ├── fonts/                  # Fontes locais
+│   ├── fonts/                  # Fontes locais (WOFF2)
 │   ├── icons/                  # Ícones e favicons
-│   ├── imagens/                # Fotos otimizadas (WebP)
+│   ├── imagens/                # Fotos otimizadas (AVIF/WebP)
+│   ├── _headers                # Headers HTTP de segurança e cache
+│   ├── _redirects              # Redirecionamentos estáticos
 │   ├── robots.txt              # Diretrizes para crawlers e bots de IA
 │   ├── sitemap.xml             # Mapa do site para SEO
 │   ├── llms.txt                # Resumo executivo para IAs
 │   └── llms-full.txt           # Dossiê completo para IAs
 ├── scripts/                    # Scripts do projeto
-│   ├── automation/             # Automações em Python (SEO e API)
-│   └── build/                  # Scripts de build em Node.js
+│   ├── automation/             # Automações em Node.js e Python (SEO e API)
+│   └── build/                  # Scripts de build, validação, Lighthouse e purge
 ├── src/                        # Código fonte
+│   ├── config/                 # Configuração do Lighthouse CI
 │   ├── data/                   # vagas.json e amenities.json
-│   ├── js/                     # Lógica principal (script.js)
+│   ├── js/                     # Lógica principal (script.js / script.min.js)
 │   ├── pages/                  # index.html, fotos.html, 404.html
 │   └── styles/                 # input.css (Tailwind)
 ├── dist/                       # (Gerado) Versão de produção otimizada
-├── package.json                # Dependências e Scripts NPM
-└── staticwebapp.config.json    # Configuração Azure SWA
+└── package.json                # Dependências e Scripts NPM
 ```
 
 ---
@@ -133,7 +134,7 @@ npm run dev
 Abra `src/pages/index.html` no seu navegador (ou use uma extensão como Live Server).
 
 **Gerar Build de Produção:**
-Cria a pasta `dist/` com arquivos minificados, assets copiados, aplica versionamento de cache automático e gera o Service Worker.
+Executa formatação, lint, metadados, build, minificação com cache-busting SHA-256 em `dist/`, validação de integridade, Lighthouse CI periódico e purge de cache Cloudflare.
 
 ```bash
 npm run build:dist
@@ -145,7 +146,7 @@ npm run build:dist
 
 | Canal         | Link                                                                            |
 | :------------ | :------------------------------------------------------------------------------ |
-| **WhatsApp**  | +55 (12) 99217-1061                                                             |
+| **WhatsApp**  | +55 (11) 96906-2710 (André / PM)                                                |
 | **Instagram** | [@republicasantograuitajuba](https://instagram.com/republicasantograuitajuba)   |
 | **Email**     | [Victoraugusto4096@gmail.com](mailto:Victoraugusto4096@gmail.com)               |
 | **GitHub**    | [victor-silverio/repsantograu](https://github.com/victor-silverio/repsantograu) |

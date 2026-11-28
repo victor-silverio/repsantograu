@@ -81,8 +81,7 @@ repsantograu/
 │   ├── pages/
 │   │   ├── 404.html                       # Página 404 personalizada
 │   │   ├── fotos.html                     # Galeria completa com Lightbox e Zoom
-│   │   ├── index.html                     # Página principal
-│   │   └── offline.html                   # Página de fallback sem conexão
+│   │   └── index.html                     # Página principal
 │   └── styles/
 │       └── input.css                      # CSS fonte do Tailwind v4 com fontes locais e animações
 ├── dist/                                  # Diretório compilado final (deployado no Cloudflare Pages)
@@ -115,7 +114,7 @@ flowchart TD
     subgraph distStep[Processamento do build_dist.js]
         C1[Limpar dist/]
         C2[Copiar public/, src/pages/ e styles.css]
-        C3[Gerar slugs nativos: fotos/index.html, 404/index.html, offline/index.html]
+        C3[Gerar slugs nativos: fotos/index.html, 404/index.html]
         C4[Cache-Busting SHA-256 nos HTMLs do dist]
         C5[Minificar HTML, JS e JSON recursivamente]
         C1 --> C2 --> C3 --> C4 --> C5
@@ -153,7 +152,7 @@ flowchart TD
 6. **`node scripts/build/build_dist.js`**:
    - Limpa e recria a pasta `dist/`.
    - Copia todos os arquivos estáticos e subpastas de `public/`, páginas de `src/pages/` e `styles.css`.
-   - Cria cópias das páginas em subdiretórios slug (`dist/fotos/index.html`, `dist/404/index.html`, `dist/offline/index.html`) para suporte nativo a trailing slash sem loops de redirecionamento no Cloudflare Pages.
+   - Cria cópias das páginas em subdiretórios slug (`dist/fotos/index.html`, `dist/404/index.html`) para suporte nativo a trailing slash sem loops de redirecionamento no Cloudflare Pages.
    - Aplica **Cache-Busting SHA-256** anexando `?v=<hash>` em links e scripts nos arquivos HTML dentro de `dist/`. Fontes `.woff2` e URLs externas são preservadas.
    - Minifica recursivamente arquivos HTML, JS e JSON em `dist/`.
 
@@ -172,7 +171,7 @@ flowchart TD
 
 O arquivo `functions/_middleware.js` é executado na borda da Cloudflare a cada requisição:
 
-- **Redirecionamento Canônico (301)**: Qualquer acesso vindo de `*.pages.dev` ou `repsantograu.online` é imediatamente redirecionado para `www.repsantograu.com.br`.
+- **Redirecionamento Canônico (301)**: Qualquer acesso vindo de `*.pages.dev`, `repsantograu.com.br` (sem `www`) ou `http://` é imediatamente redirecionado para `https://www.repsantograu.com.br`.
 - **Early Hints (HTTP 103)**: Em respostas `text/html`, injeta cabeçalhos `Link` com `rel=preload` para as fontes críticas (`Montserrat` e `Playfair Display`), acelerando o carregamento antes do download do HTML completo.
 
 ### 2. Cabeçalhos HTTP (`public/_headers`)
