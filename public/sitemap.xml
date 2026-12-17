@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
 <loc>https://www.repsantograu.com.br/</loc>
-<lastmod>2026-08-20</lastmod>
+<lastmod>2026-11-28</lastmod>
 <changefreq>daily</changefreq>
 <priority>1.0</priority>
 <image:image>
@@ -26,7 +26,7 @@
 <image:caption>Cozinha completa e equipada da moradia estudantil com eletrodomésticos</image:caption>
 </image:image>
 <image:image>
-<image:loc>https://www.repsantograu.com.br/imagens/encontrao_2.webp</image:loc>
+<image:loc>https://www.repsantograu.com.br/imagens/encontrao.webp</image:loc>
 <image:title>Encontrão da Santo Grau</image:title>
 <image:caption>Moradores e ex-alunos reunidos no Encontrão da República Santo Grau</image:caption>
 </image:image>
@@ -43,13 +43,13 @@
 </url>
 <url>
 <loc>https://www.repsantograu.com.br/fotos/</loc>
-<lastmod>2026-08-20</lastmod>
+<lastmod>2026-11-28</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 <image:image>
 <image:loc>https://www.repsantograu.com.br/imagens/Casa/Suite/suite_1.webp</image:loc>
-<image:title>Quarto Duplo com Suíte</image:title>
-<image:caption>Quarto duplo espaçoso com camas de solteiro e mesas de estudo individuais</image:caption>
+<image:title>Suíte Tripla</image:title>
+<image:caption>Suíte tripla espaçosa com camas de solteiro e mesas de estudo individuais</image:caption>
 </image:image>
 <image:image>
 <image:loc>https://www.repsantograu.com.br/imagens/Casa/Suite/banheiro_suite.webp</image:loc>
