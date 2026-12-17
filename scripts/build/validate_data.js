@@ -13,8 +13,8 @@ const vagasSchema = z
     year: z
       .string()
       .regex(
-        /^\d{4}\.\d$/,
-        'Formato de ano inválido (esperado: AAAA.S, ex: 2026.2)'
+        /^\d{4}(\.\d)?$/,
+        'Formato de ano inválido (esperado: AAAA ou AAAA.S, ex: 2027 ou 2027.1)'
       ),
     total_slots: z
       .number()
