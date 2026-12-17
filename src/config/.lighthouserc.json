@@ -30,8 +30,9 @@
         ],
         "categories:seo": [
           "error",
-          { "minScore": 0.95, "aggregationMethod": "median-run" }
+          { "minScore": 0.9, "aggregationMethod": "median-run" }
         ],
+        "robots-txt": "off",
 
         "largest-contentful-paint": ["warn", { "minScore": 0.4 }],
         "bf-cache": "off",

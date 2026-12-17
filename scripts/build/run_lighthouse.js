@@ -159,9 +159,13 @@ if (process.env.CF_PAGES === '1' && process.env.GH_WRITE_TOKEN) {
       );
     }
   } catch (err) {
+    const safeMsg = String(err.message || '').replace(
+      /https:\/\/[^@\s]+@github\.com/g,
+      'https://[REDACTED]@github.com'
+    );
     console.warn(
       '⚠️  Aviso: Não foi possível dar push no GitHub (verifique as permissões do token):',
-      err.message
+      safeMsg
     );
   }
 }
