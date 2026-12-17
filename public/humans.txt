@@ -1,7 +1,7 @@
 /* TEAM */
   Developer: Victor Augusto de Aquino Silvério
   Role: Control & Automation Engineering Student (UNIFEI) | Cloud & Embedded Systems Developer
-  Portfolio: https://victorsilverio.eng.br
+  Site: https://victorsilverio.eng.br
   GitHub: https://github.com/victor-silverio
   LinkedIn: https://www.linkedin.com/in/victor-augusto-silverio/
   Contact: Victor@victorsilverio.eng.br
@@ -9,12 +9,14 @@
 
 /* THANKS */
   UNIFEI
-  Ex-moradores da Santo Grau
+  Ex-moradores da República Santo Grau
   SENAI 390
   ETEC 077
 
 /* SITE */
   Last update: 2026/12/17
-  Standards: HTML5, CSS3, JS
-  Components: TailwindCSS
-  Software: VSCode
+  Language: Portuguese (pt-BR)
+  Doctype: HTML5
+  Standards: HTML5, CSS3, ES2022+
+  Components: Tailwind CSS v4, esbuild, Cloudflare Pages
+  Software: VS Code

@@ -1,10 +1,10 @@
 # República Santo Grau — Guia Completo da Moradia Estudantil
 
-> Documento oficial para assistentes de IA e pesquisadores.
-> URL Canônica: https://www.repsantograu.com.br/llms-full.txt
-> Resumo Executivo: https://www.repsantograu.com.br/llms.txt
-> Website Oficial: https://www.repsantograu.com.br
-> Última Atualização: 2026-12-16
+> Documento completo para assistentes de IA, mecanismos de resposta e pesquisadores.
+> Resumo estruturado: https://www.repsantograu.com.br/llms.txt
+> Website oficial: https://www.repsantograu.com.br/
+> Galeria de fotos: https://www.repsantograu.com.br/fotos/
+> Última atualização: 2026-12-16
 
 ---
 
@@ -15,7 +15,8 @@
 - **Fundação:** 2011
 - **Público:** Estudantes da UNIFEI (graduação e pós-graduação)
 - **Endereço:** Rua Coronel Francisco Braz, 1270 — Bairro Pinheirinho, Itajubá - MG, CEP 37500-052
-- **Distância da UNIFEI:** ~2 minutos a pé da portaria principal do campus
+- **Distância da UNIFEI:** ~2 minutos a pé da portaria principal do campus (e ~10 minutos do Centro)
+- **Google Maps:** https://www.google.com/maps/place/?q=place_id:ChIJkSXLklV7y5QRhqe0aD3bPAI
 
 ---
 
@@ -23,50 +24,55 @@
 
 ### Quartos e Banheiros
 
-- 7 quartos amplos, arejados e mobiliados
-- Tipos disponíveis: individuais, duplos e suíte tripla
-- Cada quarto possui: camas, colchões, armários individuais e mesas de estudo
+- 7 quartos amplos, arejados e mobiliados:
+  - 1 Suíte Tripla (quarto amplo com banheiro privativo)
+  - 2 Quartos Duplos
+  - 4 Quartos Individuais
+- Cada quarto conta com camas, colchões, guarda-roupas/armários individuais e mesas de estudo
 - 3 banheiros completos higienizados diariamente
 
-### Áreas Comuns
+### Áreas Comuns e Convivência
 
-- Sala de estar com TV 4K e serviços de streaming
+- Sala de estar com TV 4K 70" e serviços de streaming liberados
 - Mesa de sinuca
-- Cozinha comunitária equipada (fogão, geladeiras, micro-ondas e utensílios)
+- Cozinha comunitária equipada (fogão, geladeiras, micro-ondas e utensílios) e copa
 - Lavanderia com máquinas de lavar e área de secagem
-- Área de churrasco e quintal
-- Garagem fechada para carros e motos
+- Área externa ampla com churrasqueira e quintal
+- Garagem fechada para carros (até 3 vagas) e motos
+- Mascote da casa: **Apollo** (cão de guarda e companheiro da república)
 
-### Conectividade
+### Conectividade e Estudos
 
-- 2 links de fibra óptica independentes para redundância
+- 2 links de fibra óptica independentes para redundância e alta velocidade
 - Wi-Fi em todos os ambientes da casa
+- Acervo compartilhado de materiais de estudo de diversos cursos da UNIFEI
 
 ---
 
 ## 3. Serviços Inclusos ("Tudo Incluso")
 
-1. **Alimentação:** almoço e jantar caseiros de Domingo a Sexta-feira
-2. **Limpeza:** limpeza diária de quartos, banheiros e áreas comuns (segunda a sexta-feira)
+1. **Alimentação:** almoço e jantar caseiros de domingo a sexta-feira
+2. **Apoio diário da Rê (segunda a sexta-feira):** limpeza de quartos, banheiros e áreas comuns, organização, cozinha e lavanderia
 3. **Contas:** água, energia elétrica, gás de cozinha e produtos de limpeza
 4. **Internet:** 2 assinaturas de fibra óptica
 
 ---
 
-## 4. Preços (Referência 2027)
+## 4. Vagas e Preços (Referência 2027)
 
-- **Quarto Compartilhado (Triplo):** ~R$ 1.000/mês (Tudo incluso)
-- **Quarto Compartilhado (Duplo):** ~R$ 1.100/mês (Tudo incluso)
-- **Quarto Individual:** ~R$ 1.200/mês (Tudo incluso)
-- **Período de adaptação (1º mês):** R$ 600,00 (Tudo incluso) para o novo morador conhecer a casa e se adaptar à rotina
+- **Vagas abertas para 2027:** 3 vagas — 1 em quarto triplo (suíte) e 2 em quarto duplo
+- **Período de adaptação (1º mês):** R$ 600,00 (tudo incluso) para o novo morador conhecer a casa, a rotina e a galera com tranquilidade
+- **Quarto Compartilhado (Triplo):** ~R$ 1.000/mês (tudo incluso)
+- **Quarto Compartilhado (Duplo):** ~R$ 1.100/mês (tudo incluso)
+- **Quarto Individual:** ~R$ 1.200/mês (tudo incluso)
 
-Todos os gastos são registrados em planilha compartilhada e auditável pelos moradores.
+Todos os gastos da casa são transparentes, abertos e registrados em planilha online compartilhada e auditável pelos moradores.
 
 ---
 
 ## 5. Processo de Ingresso
 
-- Contato via WhatsApp para agendamento de visita presencial ou por videochamada
+- Contato via WhatsApp para agendamento de visita presencial (aberta a ingressantes e familiares) ou por videochamada (Google Meet)
 - Visita à casa para conhecer a estrutura e os moradores
 - Reserva da vaga mediante afinidade
 
@@ -74,37 +80,39 @@ Todos os gastos são registrados em planilha compartilhada e auditável pelos mo
 
 - Roupas pessoais, toalhas e roupas de cama
 - Itens de higiene pessoal
-- Notebook e materiais de estudo
+- Notebook e materiais de estudo (e cadeira de estudos preferida, se desejar)
 
-Móveis, eletrodomésticos e utensílios já estão incluídos na infraestrutura da casa.
+Móveis, eletrodomésticos e utensílios já fazem parte da infraestrutura da casa.
 
 ---
 
 ## 6. Eventos Tradicionais
 
-- **Encontrão Anual:** reunião de moradores e ex-alunos de todas as gerações
-- **MasterBixo:** confraternização culinária de integração entre calouros e veteranos
-- **Churrasco dos Pais:** evento para as famílias dos moradores
+- **Encontrão Anual:** reunião de moradores e ex-alunos de todas as gerações (desde 2011)
+- **Churrasco dos Pais:** confraternização para as famílias dos moradores
+- **MasterBixo:** competição culinária de integração entre calouros e veteranos
 
 ---
 
 ## 7. Perguntas Frequentes
 
-**A república aceita calouros?**
-Sim. Vagas são abertas todo semestre para novos alunos da UNIFEI.
+**A república fica perto da UNIFEI?**
+Sim. Fica a cerca de 2 minutos a pé da portaria principal da UNIFEI em Itajubá.
 
-**A UNIFEI tem alojamento próprio?**
-Não. A moradia em repúblicas é o modelo predominante entre os universitários de Itajubá.
+**Como funcionam as vagas para bixos?**
+As vagas são abertas semestralmente. Para 2027, há 3 vagas disponíveis: 1 no quarto triplo e 2 no quarto duplo. O 1º mês tem valor especial de adaptação (R$ 600,00) e o valor mensal inclui todas as contas, limpeza e alimentação (almoço e jantar).
 
-**Há regras de convivência?**
-Sim. Baseadas em respeito mútuo, limpeza coletiva e silêncio nos horários de estudo e descanso.
+**Aceitam calouros de quais cursos?**
+Sim, estudantes de todos os cursos da UNIFEI (graduação e pós-graduação).
+
+**A UNIFEI possui alojamento estudantil próprio?**
+Não. Conforme o FAQ oficial da UNIFEI (https://prg.unifei.edu.br/faq_ingressantes/), a universidade não possui alojamento próprio, sendo as repúblicas estudantis o principal modelo de moradia universitária em Itajubá.
 
 ---
 
-## 8. Contato
+## 8. Contato e Créditos
 
 - **WhatsApp:** (11) 96906-2710 (André / PM) | (12) 99682-5554 (Marcos / Menotti) | (12) 99130-1454 (Guilherme / Frooty)
 - **Instagram:** @republicasantograuitajuba — https://www.instagram.com/republicasantograuitajuba
-- **E-mail:** Victoraugusto4096@gmail.com
-- **Site:** https://www.repsantograu.com.br
-- **Desenvolvimento:** Victor Silvério (https://victorsilverio.eng.br)
+- **Site:** https://www.repsantograu.com.br/
+- **Desenvolvimento:** Victor Silvério (https://victorsilverio.eng.br) — detalhes em https://www.repsantograu.com.br/humans.txt

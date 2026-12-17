@@ -1,49 +1,30 @@
-# República Santo Grau — Moradia Estudantil UNIFEI
+# República Santo Grau
 
-> Resumo Executivo para Assistentes de IA
-> Website Oficial: https://www.repsantograu.com.br
-> Documento Completo: https://www.repsantograu.com.br/llms-full.txt
-> Última Atualização: 2026-12-16
+> Moradia estudantil masculina tradicional em Itajubá (MG), a 2 minutos a pé da UNIFEI. Fundada em 2011, opera no modelo "Tudo Incluso" com alimentação, limpeza, contas e internet inclusas na mensalidade.
 
-A **República Santo Grau** é uma moradia estudantil masculina tradicional em Itajubá (MG), a 2 minutos a pé da UNIFEI. Fundada em 2011, opera no modelo "Tudo Incluso" — refeições, limpeza, contas e internet estão inclusos no valor mensal.
+Localizada na Rua Coronel Francisco Braz, 1270 — Bairro Pinheirinho, Itajubá - MG (CEP 37500-052). Possui 7 quartos mobiliados (1 suíte tripla, 2 quartos duplos e 4 quartos individuais), 3 banheiros completos, 2 links de fibra óptica, almoço e jantar de domingo a sexta, apoio diário da Rê (segunda a sexta), sala com TV 4K 70" e sinuca, área de churrasco, garagem e o mascote Apollo.
 
-## Localização
+## Páginas do Site
 
-- **Endereço:** Rua Coronel Francisco Braz, 1270 — Bairro Pinheirinho, Itajubá - MG, CEP 37500-052
-- **Distância da UNIFEI:** ~2 minutos a pé da portaria principal do campus
+- [Página Inicial](https://www.repsantograu.com.br/): Visão geral da República Santo Grau, vagas abertas para 2027, estrutura completa, eventos tradicionais, linha do tempo (2011–2026), ex-moradores e FAQ.
+- [Galeria de Fotos](https://www.repsantograu.com.br/fotos/): Tour fotográfico detalhado da fachada, quintal, sala de estar, cozinha/copa, suíte tripla e quartos duplos.
 
-## Acomodações
+## Vagas e Preços (2027)
 
-- 7 quartos amplos e mobiliados (opções individuais, duplos e suíte tripla)
-- Camas, colchões, armários individuais e mesas de estudo em todos os quartos
-- 3 banheiros completos
-
-## Áreas Comuns e Lazer
-
-- Sala de estar com TV 4K e streaming
-- Mesa de sinuca
-- Área de churrasco e quintal
-- Garagem fechada para carros e motos
-
-## Serviços Inclusos
-
-1. Almoço e jantar caseiros (Domingo a Sexta-feira)
-2. Limpeza diária de quartos, banheiros e áreas comuns (com apoio da Rê)
-3. Água, energia elétrica, gás e produtos de limpeza
-4. 2 links de fibra óptica com Wi-Fi em toda a casa
-
-## Preços (Referência 2027)
-
-- Quarto Compartilhado (Triplo): ~R$ 1.000/mês (Tudo incluso)
-- Quarto Compartilhado (Duplo): ~R$ 1.100/mês (Tudo incluso)
-- Quarto Individual: ~R$ 1.200/mês (Tudo incluso)
-- **Período de adaptação:** 1º mês por R$ 600,00 (Tudo incluso) para o novo morador conhecer a casa e se adaptar à rotina
+- **Vagas abertas (2027):** 3 vagas — 1 em quarto triplo (suíte) e 2 em quarto duplo.
+- **Período de adaptação (1º mês):** R$ 600,00 (tudo incluso).
+- **Quarto Compartilhado (Triplo):** ~R$ 1.000/mês (tudo incluso).
+- **Quarto Compartilhado (Duplo):** ~R$ 1.100/mês (tudo incluso).
+- **Quarto Individual:** ~R$ 1.200/mês (tudo incluso).
 
 ## Contato
 
 - **WhatsApp:** (11) 96906-2710 (André / PM) | (12) 99682-5554 (Marcos / Menotti) | (12) 99130-1454 (Guilherme / Frooty)
-- **Instagram:** @republicasantograuitajuba — https://www.instagram.com/republicasantograuitajuba
-- **Site:** https://www.repsantograu.com.br
-- **Desenvolvimento:** Victor Silvério (https://victorsilverio.eng.br)
+- [Instagram Oficial](https://www.instagram.com/republicasantograuitajuba): Dia a dia, eventos e novidades da república (`@republicasantograuitajuba`).
+- [Google Maps](https://www.google.com/maps/place/?q=place_id:ChIJkSXLklV7y5QRhqe0aD3bPAI): Localização exata e avaliações no Google.
 
-Para mais detalhes, consulte https://www.repsantograu.com.br/llms-full.txt
+## Optional
+
+- [Dossiê Completo (llms-full.txt)](https://www.repsantograu.com.br/llms-full.txt): Documento completo com todos os detalhes de infraestrutura, serviços, regras, processo de ingresso, eventos e FAQ.
+- [Sitemap XML](https://www.repsantograu.com.br/sitemap.xml): Mapa de URLs e imagens canônicas do site.
+- [Créditos e Equipe (humans.txt)](https://www.repsantograu.com.br/humans.txt): Desenvolvimento por Victor Silvério (https://victorsilverio.eng.br) e stack técnico do site.
