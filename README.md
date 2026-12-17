@@ -72,6 +72,12 @@ A arquitetura foi desenhada para ser segura, rápida e diretamente legível por 
 - **O que faz:** Valida com Zod (`src/data/vagas.json`, aceitando formato `AAAA` ou `AAAA.S`, e `src/data/amenities.json`) e regenera o HTML principal atualizando o badge de vagas, comodidades, FAQ e JSON-LD.
 - **Script:** `scripts/build/update_vacancy.js`
 
+### 4. Purga Automática de Cache Cloudflare (Build Step)
+
+- **Quando:** Ao final do pipeline de produção (`npm run build:dist`).
+- **O que faz:** Limpa automaticamente todo o cache da zona na CDN da Cloudflare via API (`purge_everything: true`) usando `CLOUDFLARE_ZONE_ID` e `CLOUDFLARE_API_TOKEN` configurados no ambiente.
+- **Script:** `scripts/build/purge_cache.js`
+
 ---
 
 ## 📂 Estrutura de Arquivos
