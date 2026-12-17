@@ -44,5 +44,6 @@ A **República Santo Grau** é uma moradia estudantil masculina tradicional em I
 - **WhatsApp:** (11) 96906-2710 (André / PM) | (12) 99682-5554 (Marcos / Menotti) | (12) 99130-1454 (Guilherme / Frooty)
 - **Instagram:** @republicasantograuitajuba — https://www.instagram.com/republicasantograuitajuba
 - **Site:** https://www.repsantograu.com.br
+- **Desenvolvimento:** Victor Silvério (https://victorsilverio.eng.br)
 
 Para mais detalhes, consulte https://www.repsantograu.com.br/llms-full.txt
