@@ -44,6 +44,7 @@ Allow: /
 
 # Regra geral
 User-agent: *
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 
 Sitemap: https://www.repsantograu.com.br/sitemap.xml
